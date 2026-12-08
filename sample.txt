@@ -1,0 +1,2 @@
+Hello, this is my original file.
+This file is used for testing file integrity.

@@ -1,0 +1,2 @@
+These are my personal notes.
+File integrity monitoring project.
