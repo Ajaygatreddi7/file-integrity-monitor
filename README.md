@@ -71,3 +71,17 @@ python main.py
 ## Security Disclaimer
 
 This is an educational cybersecurity project. The baseline hashes and activity logs are stored locally. An attacker with sufficient access could modify these files, so this project is not a tamper-proof enterprise security solution.
+
+## Screenshots
+
+### 1. Safe File Detection
+
+All monitored files match their original SHA-256 hashes.
+
+![Safe Status](screenshots/safe-status.jpg)
+
+### 2. Modified File Detection
+
+The system detects unauthorized file modifications by comparing current hashes with the stored baseline.
+
+![Modified File](screenshots/modified-file.jpg)
